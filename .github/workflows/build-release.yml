@@ -1,4 +1,4 @@
-name: Build executables
+name: Build release binaries
 
 on:
   workflow_dispatch:
@@ -43,7 +43,7 @@ jobs:
           files: dist/NmapGUI.exe
 
   linux:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
 
